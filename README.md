@@ -37,4 +37,4 @@ Model checkpoints (`.pt` weights) are not included in this repository; only the 
 
 ## Report
 
-The full written report (methods, results, discussion) is available at: `[link to report, if hosted alongside this repo]`.
+The full written report (methods, results, discussion) is available at: `TBD`.
